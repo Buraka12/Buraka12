@@ -49,8 +49,12 @@ var burak = new Developer
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Buraka12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Burak's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Buraka12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Buraka12&theme=tokyonight" alt="Burak's Profile Details" />
+</div>
+
+<div align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Buraka12&theme=tokyonight" alt="Burak's GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Buraka12&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
