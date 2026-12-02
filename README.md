@@ -1,6 +1,6 @@
 ### Hi there, I'm Burak 👋
 
-Computer Engineering student & Indie Game Developer. I enjoy building 3D games, low-level systems, and practical backend tools.
+Computer Engineering student & Indie Game Developer. I enjoy building 2D-3D games, low-level systems, and practical backend tools.
 
 #### 🚀 Currently Working On
 - 🎮 Developing a 3D first-person simulation game in **Godot** & **C#**
