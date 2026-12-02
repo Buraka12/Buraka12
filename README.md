@@ -12,11 +12,6 @@ Computer Engineering student & Indie Game Developer. I enjoy building 2D-3D game
   </a>
 </p>
 
-#### 📊 GitHub Stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Buraka12&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Buraka12&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-</p>
-
 #### 📫 Connect
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://itch.io/profile/buraka12)
 [![Email](https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white)](mailto:taciburak44@gmail.com)
